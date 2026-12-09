@@ -2,8 +2,14 @@ Package: phenoloom
 Type: Package
 Title: CTTIR Spatial Biology Suite
 Version: 0.2.0
-Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-    role = c("aut", "cre", "cph"))
+Authors@R: c(
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("Marco", "Mannes", role = "aut"),
+    person("Emil", "Chteinberg", role = "aut"),
+    person("Gerhard", "Achatz", role = "aut"),
+    person("Konrad", "Steinestel", role = "aut"),
+    person("Hanno", "Witte", role = "aut")
+  )
 Description: An installation framework for the CTTIR spatial biology suite.
     Declares 'segmantR', 'cellspecR', 'gatekeepR', and 'phenoscapR' as required
     dependencies so that standard package installation installs the suite
