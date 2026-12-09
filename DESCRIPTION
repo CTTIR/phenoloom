@@ -3,7 +3,8 @@ Type: Package
 Title: CTTIR Spatial Biology Suite
 Version: 0.2.0
 Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-    role = c("aut", "cre", "cph"))
+    role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University"))
 Description: An installation framework for the CTTIR spatial biology suite.
     Declares 'segmantR', 'cellspecR', 'gatekeepR', and 'phenoscapR' as required
     dependencies so that standard package installation installs the suite
