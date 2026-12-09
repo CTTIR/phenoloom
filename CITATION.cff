@@ -8,12 +8,12 @@ authors:
   affiliation: "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"
 - family-names: Mannes
   given-names: Marco
-- family-names: Chteinberg
-  given-names: Emil
 - family-names: Achatz
   given-names: Gerhard
 - family-names: Steinestel
   given-names: Konrad
+- family-names: Chteinberg
+  given-names: Emil
 - family-names: Witte
   given-names: Hanno
 version: 0.2.0

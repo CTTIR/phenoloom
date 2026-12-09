@@ -6,9 +6,9 @@ Authors@R: c(
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
       comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("Marco", "Mannes", role = "aut"),
-    person("Emil", "Chteinberg", role = "aut"),
     person("Gerhard", "Achatz", role = "aut"),
     person("Konrad", "Steinestel", role = "aut"),
+    person("Emil", "Chteinberg", role = "aut"),
     person("Hanno", "Witte", role = "aut")
   )
 Description: An installation framework for the CTTIR spatial biology suite.
