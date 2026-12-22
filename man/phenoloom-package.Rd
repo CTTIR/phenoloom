@@ -38,6 +38,6 @@ cellspecR::cs_assert_valid(x)
 \url{https://r-spatial.github.io/sf/}
 }
 \author{
-R. Heller \email{raban.heller@uni-ulm.de}
+R. Heller \email{raban.heller@uni-ulm.de} (\href{https://orcid.org/0000-0001-8006-9742}{ORCID})
 }
 \keyword{package}
